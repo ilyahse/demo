@@ -1,3 +1,3 @@
 hello itmo
 hello world
-OMP
+OMP_2025
